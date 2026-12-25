@@ -1,4 +1,4 @@
-FROM node:26-alpine as build
+FROM node:26.15.1-alpine as build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
